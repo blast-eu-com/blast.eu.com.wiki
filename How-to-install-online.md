@@ -44,3 +44,23 @@
 * Run the install script
 
 `./blast_frontend_online_installer.sh`
+
+* Update frontend config **OPTIONAL**
+
+`# cd /etc/blast.eu.com`
+
+`# vim blast_frontend_active.conf`
+
+* Config frontend loopback
+
+`# cd /opt/blast.eu.com/frontend/static/js`
+
+`# vim frontend.js`
+
+* Enable frontend service
+
+`# systemctl enable frontend.blast.eu.com.service`
+
+* Start frontend service
+
+`# systemctl start frontend.blast.eu.com.service`
