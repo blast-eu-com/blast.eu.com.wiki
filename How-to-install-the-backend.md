@@ -1,0 +1,37 @@
+# Install blast backend online
+
+
+* Run the install script
+
+`# ./blast_backend_online_installer.sh`
+
+
+* Config the UWSGI
+
+`# cd /opt/blast.eu.com/backend`
+
+`# vim main.ini`
+
+
+* Config backend config file
+
+`# cd /etc/blast.eu.com`
+
+`# vim backend.yml`
+
+
+* Create blast indices for elasticsearch
+
+`# cd /opt/blast.eu.com/builder`
+
+`# ./builder.sh`
+
+
+* Enable backend service
+
+`# systemctl enable backend.blast.eu.com.service`
+
+
+* Start backend service
+
+`# systemctl start backend.blast.eu.com.service`
