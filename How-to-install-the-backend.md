@@ -35,3 +35,8 @@
 * Start backend service
 
 `# systemctl start backend.blast.eu.com.service`
+
+
+
+
+Install blast frontend online
