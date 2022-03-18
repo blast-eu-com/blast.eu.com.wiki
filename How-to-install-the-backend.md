@@ -39,4 +39,8 @@
 
 
 
-Install blast frontend online
+# Install blast frontend online
+
+* Run the install script
+
+`./blast_frontend_online_installer.sh`
