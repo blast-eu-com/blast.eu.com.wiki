@@ -1,1 +1,1 @@
-© Blast 2022 All rights reserved - Brussels, BE
+[www.blast.eu.com](https://www.blast.eu.com) © Blast 2022 All rights reserved - Brussels, BE
